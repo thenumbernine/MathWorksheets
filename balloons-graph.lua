@@ -9,12 +9,12 @@ local elements = assert(json.decode(
 ))
 
 --[[ only elements with resistivity
-local res = table(elements):filter(function(e) return e.resistivity end)
+local res = table(elements):filteri(function(e) return e.resistivity end)
 print(#res)
 --]]
 
 -- [[ only gaseous (at room temp?) elements
-local gas = table(elements):filter(function(e) return e.phase == 'Gas' end)
+local gas = table(elements):filteri(function(e) return e.phase == 'Gas' end)
 print(#gas)
 --]]
 

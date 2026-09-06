@@ -26,7 +26,7 @@ table.wrapfor(path:rdir(|f, isdir|do
 end))
 :mapi(|f| f[1].path)
 :sort()
-:filter(|f|do
+:filteri(|f|do
 	if not gitfileset[f] then
 		io.stderr:write('not in git: ', f, '\n')
 	else
